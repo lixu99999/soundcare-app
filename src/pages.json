@@ -1,0 +1,40 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "SoundCare"
+      }
+    },
+    {
+      "path": "pages/generate/index",
+      "style": {
+        "navigationBarTitleText": "生成疗愈音乐"
+      }
+    },
+    {
+      "path": "pages/ai-generate/index",
+      "style": {
+        "navigationBarTitleText": "AI生成专属页"
+      }
+    },
+    {
+      "path": "pages/player/index",
+      "style": {
+        "navigationBarTitleText": "疗愈音乐播放"
+      }
+    },
+    {
+      "path": "pages/profile/index",
+      "style": {
+        "navigationBarTitleText": "我的疗愈空间"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarBackgroundColor": "#1a1a2e",
+    "navigationBarTitleText": "SoundCare",
+    "backgroundColor": "#1a1a2e"
+  }
+}
